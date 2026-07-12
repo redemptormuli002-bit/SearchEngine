@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Results</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Results for "{{ query }}"</h1>
+
+{% if results %}
+
+    {% for result in results %}
+
+        <div style="width:70%;background:white;padding:20px;margin:15px;border-radius:10px;">
+
+            <h2>{{ result.title }}</h2>
+
+            <p>{{ result.content }}</p>
+
+        </div>
+
+    {% endfor %}
+
+{% else %}
+
+<p>No results found.</p>
+
+{% endif %}
+
+<br>
+
+<a href="/">⬅ Back to Search</a>
+
+</div>
+
+</body>
+</html>

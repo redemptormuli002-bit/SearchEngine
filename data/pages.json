@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Python Programming",
+    "content": "Python is a powerful programming language used for web development, AI and automation."
+  },
+  {
+    "title": "Flask Framework",
+    "content": "Flask is a lightweight Python framework for building web applications."
+  },
+  {
+    "title": "Git and GitHub",
+    "content": "Git tracks code changes while GitHub stores Git repositories online."
+  }
+]
